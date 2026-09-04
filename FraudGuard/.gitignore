@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+target/
+*.class
+*.jar
+*.log
+.DS_Store
+*.iml
+python_ml/models/*.joblib

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TXN10234",
+    "amount": 52000,
+    "merchant": "QuickCash Traders",
+    "narration": "UPI/QuickCash Traders/urgent payment",
+    "risk_score": 0.91,
+    "rule_flags": ["high_amount", "new_merchant", "velocity_5min"],
+    "nlp_flag": true,
+    "nlp_reason": "Narration contains urgency language commonly seen in scam transfers"
+  },
+  {
+    "id": "TXN10298",
+    "amount": 1200,
+    "merchant": "City Grocers",
+    "narration": "UPI/City Grocers/monthly groceries",
+    "risk_score": 0.12,
+    "rule_flags": [],
+    "nlp_flag": false,
+    "nlp_reason": "Narration matches routine spending pattern"
+  },
+  {
+    "id": "TXN10355",
+    "amount": 75000,
+    "merchant": "Zeta Holdings Pvt Ltd",
+    "narration": "NEFT/Zeta Holdings/investment return payout",
+    "risk_score": 0.87,
+    "rule_flags": ["high_amount", "new_merchant"],
+    "nlp_flag": true,
+    "nlp_reason": "Narration references guaranteed investment returns, a common fraud pattern"
+  },
+  {
+    "id": "TXN10402",
+    "amount": 3400,
+    "merchant": "MetroFuel Station",
+    "narration": "UPI/MetroFuel Station/fuel",
+    "risk_score": 0.08,
+    "rule_flags": [],
+    "nlp_flag": false,
+    "nlp_reason": "Narration matches routine spending pattern"
+  }
+]
